@@ -16,6 +16,7 @@ crash-reports.mozilla.com
 crashlyticsreports-pa.googleapis.com
 events.backtrace.io
 gov-mobile-crash.newrelic.com
+ingest.t3.codes
 ingress.ap1.rum-ingress-coralogix.com
 ingress.ap2.rum-ingress-coralogix.com
 ingress.ap3.rum-ingress-coralogix.com
