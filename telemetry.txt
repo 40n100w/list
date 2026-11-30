@@ -14,6 +14,7 @@ collector.bsg.brave.com
 cr.brave.com
 crash-reports.mozilla.com
 crashlyticsreports-pa.googleapis.com
+edge.openspec.dev
 events.backtrace.io
 gov-mobile-crash.newrelic.com
 ingest.t3.codes
