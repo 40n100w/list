@@ -81,6 +81,7 @@ adserv-sgp1.snigelweb.com
 adserv.snigelweb.com
 adserver.juicyads.com
 adserving.optoutadvertising.com
+adsreq.resetdigital.co
 adx-sg.billowlink.com
 adx.ads.vungle.com
 adx.digitalmatter.services
