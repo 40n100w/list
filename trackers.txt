@@ -85,6 +85,7 @@ r.clarity.ms
 region1.google-analytics.com
 s.clarity.ms
 session-replay.browser-intake-datadoghq.com
+sync.streamads.media
 t.clarity.ms
 t.counter.dev
 t5.mindtake.com
