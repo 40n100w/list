@@ -8,6 +8,7 @@
 
 a.clarity.ms
 amp.shinystat.com
+analytics.id5-tech.io
 ap02.records.in.treasuredata.com
 api-sr.amplitude.com
 api-sr.eu.amplitude.com
