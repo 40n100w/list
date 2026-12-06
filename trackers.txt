@@ -69,6 +69,7 @@ logs3.xiti.com
 logs4.xiti.com
 logs6.xiti.com
 m.clarity.ms
+monitoring.nexx360.io
 n.clarity.ms
 o.clarity.ms
 p.clarity.ms
