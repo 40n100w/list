@@ -266,6 +266,7 @@ grid.bidswitch.net
 h.f1.impact-ad.jp
 hb-api.omnitagjs.com
 hb-pub.ssp.cadent.com
+hb-us-east.gammaplatform.com
 hb.adingo.jp
 hb.adscale.de
 hb.adtrue.com
