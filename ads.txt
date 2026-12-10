@@ -354,6 +354,7 @@ pbam.orangeclickmedia.com
 pbc-rtb.startappnetwork.com
 pbc.adxcg.net
 pbidj.lemmamedia.com
+pbjs-eu.xe.works
 pbjs.algotoro.com
 pbjs.anzu-rtb.live
 pbjs.bematterfull.com
@@ -423,6 +424,7 @@ prg-apac.smartadserver.com
 prg3429.smartadserver.com
 prg8.smartadserver.com
 prisma.nexx360.io
+pub.supplier.melvad.com
 pubsmart-prebid.attekmi.co
 px.adhigh.net
 r.one-bid.com
@@ -512,6 +514,7 @@ srv.scalibur.io
 ssb-global.smartadserver.com
 ssc.33across.com
 sshowads.pubmatic.com
+ssp-api.web3lina.com
 ssp-asr.digitalcaramel.com
 ssp-bidder.2trk.info
 ssp-rtb.sape.ru
@@ -552,6 +555,7 @@ targeting.unrulymedia.com
 tkprebid.aotter.net
 tredio-prebid.attekmi.co
 us-e.floxis.tech
+us-e.tru-bid.com
 us-east.pgammedia.com
 us.nexbids.com
 useast.quantumdex.io
