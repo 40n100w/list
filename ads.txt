@@ -37,6 +37,7 @@ ade.clmbtech.com
 adlywise-prebid.attekmi.co
 adnex-prebid.attekmi.co
 adpb.ust-ad.com
+ads-media.wildberries.ru
 ads.ad2iction.com
 ads.ad4game.com
 ads.adextrem.com
