@@ -144,6 +144,7 @@ bidder.doceree.com
 bidder.h12-media.com
 bidder.smartytouch.co
 bidder.viously.com
+bidder.yaleo.com
 bidders-us.adelphic.net
 bidding-dsp.ad-m.asia
 bidding.rediads.com
