@@ -98,6 +98,8 @@ trk.kissmetrics.io
 u.clarity.ms
 us01.rec.mouseflow.com
 us01.records.in.treasuredata.com
+us1rtb-user-sync.oneadtag.com
+us1rtb-user-sync.rapidtag.net
 v.clarity.ms
 ws.heatmap.com
 x.clarity.ms
