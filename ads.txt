@@ -46,6 +46,7 @@ ads.adtec.ru
 ads.bidstreamserver.com
 ads.btwnx.com
 ads.celtra.com
+ads.deepsmx.com
 ads.dotomi.com
 ads.dxkulture.com
 ads.dxtech.ai
@@ -94,6 +95,8 @@ aladdin.genieesspv.jp
 amaze.deliveryengine.adswizz.com
 antenna.adman.gr
 ap.lijit.com
+ap1.rapidtag.net
+ap1rtb.oneadtag.com
 apex.go.sonobi.com
 api.ad-hub.it
 api.bidmachine.io
@@ -235,6 +238,8 @@ endpoint.anzumarketplace.com
 endpoint2.mathilde-ads.com
 engine.bliink.io
 eu.lucead.com
+eu1.rapidtag.net
+eu1rtb.oneadtag.com
 europe.delivery.adnuntius.com
 ex.ingage.tech
 ex.visionforgex.com
@@ -564,6 +569,8 @@ us-e.floxis.tech
 us-e.tru-bid.com
 us-east.pgammedia.com
 us.nexbids.com
+us1.rapidtag.net
+us1rtb.oneadtag.com
 useast.quantumdex.io
 vast-adapter.adtonos.com
 vast.aniview.com
