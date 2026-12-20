@@ -433,6 +433,7 @@ prg-apac.smartadserver.com
 prg3429.smartadserver.com
 prg8.smartadserver.com
 prisma.nexx360.io
+pub.nexbids.com
 pub.supplier.melvad.com
 pubsmart-prebid.attekmi.co
 px.adhigh.net
