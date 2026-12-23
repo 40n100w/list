@@ -15,6 +15,7 @@ api-sr.eu.amplitude.com
 api.eu.amplitude.com
 api.ibeat-analytics.com
 api2.amplitude.com
+b-s.tercept.com
 b.clarity.ms
 beacon.krxd.net
 c.az.contentsquare.net
