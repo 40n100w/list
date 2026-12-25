@@ -225,6 +225,7 @@ direct.adsrvr.org
 display.bfmio.com
 display.bidder.taboola.com
 ds.uncn.jp
+dsp.adkernel.com
 dsp.adotmob.com
 dsp.pubnative.net
 dvrtr.innovid.com
