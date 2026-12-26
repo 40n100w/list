@@ -393,6 +393,7 @@ platform.bidgear.com
 play.adtonos.com
 point.braveglobal.tv
 point.contextualadv.com
+ppcbuzz-prebid.attekmi.co
 prd-prebid-bidder.adrino.io
 pre.ads.justpremium.com
 prebid-apac.attekmi.co
